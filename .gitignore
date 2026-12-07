@@ -1,0 +1,43 @@
+# ============ 虚拟环境 / 构建产物 ============
+venv/
+.venv/
+build/
+dist/
+dist_old_*/
+*.spec
+
+# ============ 引擎与第三方源码 ============
+# 体积大且为 GPL 授权，按 README 说明自行获取
+engine/
+src/
+
+# ============ GitHub 待提交副本（独立仓库，避免嵌套） ============
+github/
+
+# ============ 非开源内容（仅个人使用，不随仓库发布） ============
+# 项目交接文档与开发变更记录
+项目交接文档.md
+CHANGELOG_*.md
+# 验收报告 / 测试数据 / 对局样本
+output/
+
+# ============ 运行时日志与缓存 ============
+*.log
+crash.log
+error.log
+startup.log
+diagnostic.log
+fatal.log
+__pycache__/
+*.pyc
+app/tmp/
+temp/
+.tool-results/
+
+# ============ 编辑器 / 系统 ============
+.workbuddy/
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
